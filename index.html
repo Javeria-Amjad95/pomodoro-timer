@@ -1,0 +1,64 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="timer-card" id="timerCard">
+      <div class="mode-badge" id="modeBadge">Focus Mode</div>
+
+      <h1 class="timer-display" id="timerDisplay">25:00</h1>
+
+      <div class="status-text" id="statusText">
+        Stay focused and avoid distractions.
+      </div>
+
+      <div class="controls">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resumeBtn">Resume</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+
+      <div class="settings">
+        <div class="setting-group">
+          <label for="focusInput">Focus Minutes</label>
+          <input type="number" id="focusInput" min="1" max="90" value="25" />
+        </div>
+
+        <div class="setting-group">
+          <label for="breakInput">Break Minutes</label>
+          <input type="number" id="breakInput" min="1" max="30" value="5" />
+        </div>
+      </div>
+    </section>
+
+    <section class="history-card">
+      <div class="history-header">
+        <h2>Today's Focus History</h2>
+        <button id="clearHistoryBtn">Clear</button>
+      </div>
+
+      <ul id="historyList" class="history-list"></ul>
+    </section>
+  </main>
+
+  <audio id="alarmSound">
+    <source
+      src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg"
+      type="audio/ogg"
+    />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
